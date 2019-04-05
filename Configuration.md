@@ -383,7 +383,7 @@ export const control008Strc = [{
 This functionality can be configurated by adding/replacing/removing `from` fields value with other _path_'s. There is no sanity checking for checking field lengths (every character is consequential) or syntax so this is not recommended without code changes or detailed knowledge of DC-fields.
 
 # Standard fields
-DC-MARC transformation requires some standard fields to mark MARC-record to be electronical&online material. These are set in ´standardFields´-variable quoted (shortened) below. Any field present in this array is pushed directly to all MARC-records. These are not validated, but MARC will reject any invalid fields.
+DC-MARC transformation requires some standard fields to mark MARC-record to be electronical&online material. These are set in `standardFields`-variable quoted below. (shortened) Any field present in this array is pushed directly to all MARC-records. These are not validated, but MARC will reject any invalid fields.
 
 ```
 export const standardFields = [{
@@ -410,7 +410,7 @@ export const standardFields = [{
 ```
 
 # Order map
-Some MARC-fields should be in specific order, adding subfield tag to as **value** to this map and subfield order to **values* 'order' array will force this.
+Some MARC-fields should be in specific order, adding subfield tag to as **key** to this map and subfield order to **values** `order`-array (example below) will force this.
 ```
 export const orderMap = new Map([
   [
