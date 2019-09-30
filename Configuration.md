@@ -131,6 +131,8 @@ Configuration object is single **value** in configuration maps **key-value** pai
 * **unique** - _Boolean_ - if multiple _values_ are mapped to single marcTag (true) or to individual marcTags (false). ([details](https://github.com/NatLibFi/melinda-record-import-transformer-publication-archives/wiki/_new#unique))
 * **prefix** - _String_ - possible prefix to _value_.
 * **suffix** - _String_ - possible suffix to _value_.
+* **regexRemove** - _Regex_ - Regex rule of what is to be removed from value
+
 * **presetFields** - _Array of Objects_ - possibly preset subfields as objects with following fields: ([details](https://github.com/NatLibFi/melinda-record-import-transformer-publication-archives/wiki/_new#presetfields))
   * **sub** - _String_ - name of subfield.
   * **value** - _String_ - preset value of subfield.
@@ -372,7 +374,7 @@ export const control008Strc = [{
 }, {
   start: 36,
   end: 38,
-  value: null,
+  value: 'und',
   from: 'dc.language.iso'
 }, {
   start: 39,
